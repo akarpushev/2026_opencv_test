@@ -1,0 +1,34 @@
+# Виртуальное окружение
+venv/
+env/
+ENV/
+.venv/
+
+# Кэш Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Файлы IDE (PyCharm)
+.idea/
+*.iml
+.vscode/
+
+# Секреты и конфиги
+.env
+*.env
+config_local.py
+
+# Базы данных
+*.db
+*.sqlite3
+
+# Временные файлы
+*.log
+*.tmp
+*.temp
+.DS_Store
