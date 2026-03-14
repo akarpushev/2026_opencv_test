@@ -31,4 +31,4 @@ config_local.py
 *.log
 *.tmp
 *.temp
-.DS_Store
+.DS_Storetest_test.py 
